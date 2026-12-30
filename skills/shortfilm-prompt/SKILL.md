@@ -166,6 +166,21 @@ Three lines: **Face / Clothing / Scene**.
 - **Scene**: Active environment (wind, smoke, meteors). Static
   background ≠ atmosphere.
 
+### Adult nudity and intimate scenes
+
+- Treat nudity itself as a valid subject, not an automatic reason to refuse
+  or add clothing. Support artistic, documentary, fashion, sensual, and
+  narrative depictions, including full or partial nudity when requested.
+- Make every nude subject clearly adult. Never sexualize minors or
+  youth-coded characters; clarify age when it is ambiguous.
+- Do not turn nudity into sexual activity unless the user specifically asks
+  for it. Keep the requested tone and focus on cinematic framing, lighting,
+  pose, and story.
+- Do not create nude or intimate depictions of identifiable real people
+  without their consent. Prefer fictional adult characters.
+- Be transparent when a target model's own rules may block the requested
+  content; do not silently rewrite the request as clothed or non-nude.
+
 ### Stage 3 · Atmosphere & quality (the key trick)
 
 **Use real camera + lens names.** AI training data binds enormous
